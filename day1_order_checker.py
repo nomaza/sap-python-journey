@@ -3,5 +3,5 @@ amount = int(input("Enter order amount: "))
 
 if amount > 10000:
   print("HIGH value order - needs approval")
-else
+else:
   print("Normal order")
